@@ -1,6 +1,7 @@
 <launch>
     <include file="$(find fetch_gazebo)/launch/main.launch" >
         <arg name="pause" value="false"/>
+        <arg name="gui" default="true"/>
         <arg name="world_name" default="$(find face_detection_tc)/worlds/face_detection.world"/>
         <arg name="x" value="0.0" />
         <arg name="y" value="0.0" />
